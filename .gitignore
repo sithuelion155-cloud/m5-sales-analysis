@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw M5 competition data (download separately; do not redistribute)
+data/raw/*.csv
+
+# Generated intermediate and Orange input data
+out/*.csv
+out/*.parquet
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local development tool runtime files
+.github/modernize/.runtime/
